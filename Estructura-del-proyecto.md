@@ -22,4 +22,4 @@
          * Metodo de Congruencia Lineal
          * Metodo de Congruencia Multiplicativa
 ## Paginas   
-*  ### Contiene la logica de presentacion de cada uno de los modulos del programa
+* Contiene la logica de presentacion de cada uno de los modulos del programa
