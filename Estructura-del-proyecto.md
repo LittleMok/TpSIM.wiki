@@ -21,3 +21,5 @@
          * Metodo nativo de Python
          * Metodo de Congruencia Lineal
          * Metodo de Congruencia Multiplicativa
+## Paginas   
+*  ### Contiene la logica de presentacion de cada uno de los modulos del programa
